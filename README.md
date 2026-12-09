@@ -1,4 +1,8 @@
-# CMS Lecture Renamer
+<img src="assets/readme-studio.svg" width="100%" alt="CMS Renamer — project banner" />
+
+# CMS Renamer
+
+[How it works](#how-it-works) · [Install](#install) · [Privacy](#privacy)
 
 Browser extension that renames downloaded CMS lecture files to their actual title instead of the random ID GIU's CMS gives them.
 
@@ -18,7 +22,7 @@ Not on any store, so load it manually:
 1. Clone this repo / download it as zip folder
 2. Go to `edge://extensions` or `chrome://extensions`
 3. Enable **Developer mode**
-4. Click **Load unpacked** → select the `cms-renamer` folder
+4. Click **Load unpacked** → select the folder containing `manifest.json`
 
 ## Permissions
 
@@ -31,3 +35,7 @@ Runs entirely locally. No data collected, nothing sent anywhere, doesn't bypass 
 ## License
 
 MIT
+
+---
+
+Part of [Mariam Khalid's project studio](https://github.com/mariamkhalid01).
